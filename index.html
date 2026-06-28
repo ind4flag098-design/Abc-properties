@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABC Properties | Luxury Real Estate</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#090909;
+color:white;
+overflow-x:hidden;
+}
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.45);
+backdrop-filter:blur(12px);
+z-index:999;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#D4AF37;
+}
+
+nav ul{
+display:flex;
+gap:35px;
+list-style:none;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#D4AF37;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.75)),
+url("https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:70px;
+font-weight:700;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:750px;
+margin:auto;
+font-size:20px;
+color:#ddd;
+line-height:1.7;
+}
+
+.buttons{
+margin-top:40px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn1{
+background:#D4AF37;
+padding:15px 35px;
+border-radius:50px;
+color:black;
+font-weight:600;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn1:hover{
+transform:translateY(-5px);
+}
+
+.btn2{
+border:2px solid white;
+padding:15px 35px;
+border-radius:50px;
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+.btn2:hover{
+background:white;
+color:black;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:42px;
+}
+
+nav ul{
+display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+ABC Properties
+</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Properties</a></li>
+<li><a href="#">Gallery</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>Luxury Living Starts Here</h1>
+
+<p>
+Discover premium residential and commercial properties
+with trusted experts. Invest in the future with
+ABC Properties.
+</p>
+
+<div class="buttons">
+
+<a href="#" class="btn1">Explore Properties</a>
+
+<a href="#" class="btn2">Contact Us</a>
+
+</div>
+
+</div>
+
+</section><!-- ===================== PART 2 START ===================== -->
+
+<!-- ABOUT SECTION -->
+<section style="padding:100px 8%; background:#0f0f0f;">
+  
+  <h2 style="text-align:center; font-size:42px; color:#D4AF37; margin-bottom:20px;">
+    About ABC Properties
+  </h2>
+
+  <p style="max-width:900px; margin:auto; text-align:center; color:#ccc; font-size:18px; line-height:1.8;">
+    ABC Properties is a premium real estate company specializing in luxury land,
+    residential plots, and commercial investments. We focus on trust, transparency,
+    and long-term value creation for our clients.
+  </p>
+
+</section>
+
+<!-- STATS SECTION -->
+<section style="padding:80px 8%; background:#090909; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px; text-align:center;">
+
+  <div>
+    <h3 style="font-size:40px; color:#D4AF37;">500+</h3>
+    <p style="color:#aaa;">Properties Sold</p>
+  </div>
+
+  <div>
+    <h3 style="font-size:40px; color:#D4AF37;">15+</h3>
+    <p style="color:#aaa;">Years Experience</p>
+  </div>
+
+  <div>
+    <h3 style="font-size:40px; color:#D4AF37;">1200+</h3>
+    <p style="color:#aaa;">Happy Clients</p>
+  </div>
+
+  <div>
+    <h3 style="font-size:40px; color:#D4AF37;">50+</h3>
+    <p style="color:#aaa;">Locations</p>
+  </div>
+
+</section>
+
+<!-- FEATURED PROPERTIES -->
+<section style="padding:100px 8%; background:#0f0f0f;">
+
+  <h2 style="text-align:center; font-size:42px; color:white; margin-bottom:60px;">
+    Featured Properties
+  </h2>
+
+  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px;">
+
+    <!-- Card 1 -->
+    <div style="background:#141414; border:1px solid #222; border-radius:15px; overflow:hidden; transition:.3s;">
+      <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&w=800&q=80" style="width:100%; height:200px; object-fit:cover;">
+      <div style="padding:20px;">
+        <h3 style="color:#D4AF37;">Premium Plot A1</h3>
+        <p style="color:#aaa; font-size:14px;">ABC City Prime Location</p>
+        <p style="margin:10px 0; color:white;">₹45 Lakhs • 5000 Sq Ft</p>
+        <button style="padding:10px 20px; background:#D4AF37; border:none; border-radius:8px; cursor:pointer;">
+          View Details
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div style="background:#141414; border:1px solid #222; border-radius:15px; overflow:hidden;">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" style="width:100%; height:200px; object-fit:cover;">
+      <div style="padding:20px;">
+        <h3 style="color:#D4AF37;">Luxury Estate B2</h3>
+        <p style="color:#aaa; font-size:14px;">Green Valley Zone</p>
+        <p style="margin:10px 0; color:white;">₹60 Lakhs • 6000 Sq Ft</p>
+        <button style="padding:10px 20px; background:#D4AF37; border:none; border-radius:8px; cursor:pointer;">
+          View Details
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div style="background:#141414; border:1px solid #222; border-radius:15px; overflow:hidden;">
+      <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80" style="width:100%; height:200px; object-fit:cover;">
+      <div style="padding:20px;">
+        <h3 style="color:#D4AF37;">Commercial Land C3</h3>
+        <p style="color:#aaa; font-size:14px;">Business Hub Area</p>
+        <p style="margin:10px 0; color:white;">₹80 Lakhs • 8000 Sq Ft</p>
+        <button style="padding:10px 20px; background:#D4AF37; border:none; border-radius:8px; cursor:pointer;">
+          View Details
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+<!-- ===================== PART 2 START ===================== -->
+
+<!-- ABOUT SECTION -->
+<section style="padding:100px 8%; background:#0f0f0f;">
+  
+  <h2 style="text-align:center; font-size:42px; color:#D4AF37; margin-bottom:20px;">
+    About ABC Properties
+  </h2>
+
+  <p style="max-width:900px; margin:auto; text-align:center; color:#ccc; font-size:18px; line-height:1.8;">
+    ABC Properties is a premium real estate company specializing in luxury land,
+    residential plots, and commercial investments. We focus on trust, transparency,
+    and long-term value creation for our clients.
+  </p>
+
+</section>
+
+<!-- STATS SECTION -->
+<section style="padding:80px 8%; background:#090909; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px; text-align:center;">
+
+  <div>
+    <h3 style="font-size:40px; color:#D4AF37;">500+</h3>
+    <p style="color:#aaa;">Properties Sold</p>
+  </div>
+
+  <div>
+    <h3 style="font-size:40px; color:#D4AF37;">15+</h3>
+    <p style="color:#aaa;">Years Experience</p>
+  </div>
+
+  <div>
+    <h3 style="font-size:40px; color:#D4AF37;">1200+</h3>
+    <p style="color:#aaa;">Happy Clients</p>
+  </div>
+
+  <div>
+    <h3 style="font-size:40px; color:#D4AF37;">50+</h3>
+    <p style="color:#aaa;">Locations</p>
+  </div>
+
+</section>
+
+<!-- FEATURED PROPERTIES -->
+<section style="padding:100px 8%; background:#0f0f0f;">
+
+  <h2 style="text-align:center; font-size:42px; color:white; margin-bottom:60px;">
+    Featured Properties
+  </h2>
+
+  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px;">
+
+    <!-- Card 1 -->
+    <div style="background:#141414; border:1px solid #222; border-radius:15px; overflow:hidden; transition:.3s;">
+      <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&w=800&q=80" style="width:100%; height:200px; object-fit:cover;">
+      <div style="padding:20px;">
+        <h3 style="color:#D4AF37;">Premium Plot A1</h3>
+        <p style="color:#aaa; font-size:14px;">ABC City Prime Location</p>
+        <p style="margin:10px 0; color:white;">₹45 Lakhs • 5000 Sq Ft</p>
+        <button style="padding:10px 20px; background:#D4AF37; border:none; border-radius:8px; cursor:pointer;">
+          View Details
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div style="background:#141414; border:1px solid #222; border-radius:15px; overflow:hidden;">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" style="width:100%; height:200px; object-fit:cover;">
+      <div style="padding:20px;">
+        <h3 style="color:#D4AF37;">Luxury Estate B2</h3>
+        <p style="color:#aaa; font-size:14px;">Green Valley Zone</p>
+        <p style="margin:10px 0; color:white;">₹60 Lakhs • 6000 Sq Ft</p>
+        <button style="padding:10px 20px; background:#D4AF37; border:none; border-radius:8px; cursor:pointer;">
+          View Details
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div style="background:#141414; border:1px solid #222; border-radius:15px; overflow:hidden;">
+      <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80" style="width:100%; height:200px; object-fit:cover;">
+      <div style="padding:20px;">
+        <h3 style="color:#D4AF37;">Commercial Land C3</h3>
+        <p style="color:#aaa; font-size:14px;">Business Hub Area</p>
+        <p style="margin:10px 0; color:white;">₹80 Lakhs • 8000 Sq Ft</p>
+        <button style="padding:10px 20px; background:#D4AF37; border:none; border-radius:8px; cursor:pointer;">
+          View Details
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+</section><!-- ===================== PART 3 START ===================== -->
+
+<!-- GALLERY SECTION -->
+<section style="padding:100px 8%; background:#090909;">
+
+  <h2 style="text-align:center; font-size:42px; color:#D4AF37; margin-bottom:50px;">
+    Property Gallery
+  </h2>
+
+  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;">
+
+    <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80" style="width:100%; height:220px; object-fit:cover; border-radius:12px;">
+    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" style="width:100%; height:220px; object-fit:cover; border-radius:12px;">
+    <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80" style="width:100%; height:220px; object-fit:cover; border-radius:12px;">
+    <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80" style="width:100%; height:220px; object-fit:cover; border-radius:12px;">
+
+  </div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+<section style="padding:100px 8%; background:#0f0f0f;">
+
+  <h2 style="text-align:center; font-size:42px; color:#D4AF37; margin-bottom:60px;">
+    What Clients Say
+  </h2>
+
+  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px;">
+
+    <div style="background:#141414; padding:25px; border-radius:15px; border:1px solid #222;">
+      <p style="color:#ccc; line-height:1.6;">
+        "ABC Properties helped me invest in the perfect land. Highly professional and trustworthy!"
+      </p>
+      <h4 style="margin-top:15px; color:#D4AF37;">— Raj Sharma</h4>
+    </div>
+
+    <div style="background:#141414; padding:25px; border-radius:15px; border:1px solid #222;">
+      <p style="color:#ccc; line-height:1.6;">
+        "Great experience! Smooth process and excellent property options."
+      </p>
+      <h4 style="margin-top:15px; color:#D4AF37;">— Aman Singh</h4>
+    </div>
+
+    <div style="background:#141414; padding:25px; border-radius:15px; border:1px solid #222;">
+      <p style="color:#ccc; line-height:1.6;">
+        "Best real estate service in the city. Very transparent dealing."
+      </p>
+      <h4 style="margin-top:15px; color:#D4AF37;">— Neha Verma</h4>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section style="padding:100px 8%; background:#090909;">
+
+  <h2 style="text-align:center; font-size:42px; color:#D4AF37; margin-bottom:50px;">
+    Contact Us
+  </h2>
+
+  <form style="max-width:600px; margin:auto; display:flex; flex-direction:column; gap:15px;">
+
+    <input type="text" placeholder="Your Name" style="padding:12px; border-radius:8px; border:none; outline:none;">
+    <input type="email" placeholder="Your Email" style="padding:12px; border-radius:8px; border:none; outline:none;">
+    <textarea placeholder="Your Message" style="padding:12px; border-radius:8px; border:none; outline:none; height:120px;"></textarea>
+
+    <button type="submit" style="padding:12px; background:#D4AF37; border:none; border-radius:8px; cursor:pointer; font-weight:bold;">
+      Send Message
+    </button>
+
+  </form>
+
+</section>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/91XXXXXXXXXX" 
+   style="position:fixed; bottom:20px; right:20px; background:#25D366; color:white; padding:15px 18px; border-radius:50px; text-decoration:none; font-weight:bold; box-shadow:0 0 10px rgba(0,0,0,0.4);">
+   WhatsApp
+</a>
+
+<!-- ===================== PART 3 END ===================== --><!-- ===================== PART 4 START ===================== -->
+
+<!-- FOOTER -->
+<footer style="padding:60px 8%; background:#000; text-align:center; border-top:1px solid #222;">
+
+  <h2 style="color:#D4AF37; margin-bottom:10px;">ABC Properties</h2>
+
+  <p style="color:#aaa; max-width:600px; margin:auto; line-height:1.7;">
+    Luxury real estate solutions for modern investors. Trust, transparency and long-term value is our promise.
+  </p>
+
+  <div style="margin-top:20px; color:#666;">
+    © 2026 ABC Properties. All Rights Reserved.
+  </div>
+
+</footer>
+
+<!-- SIMPLE SCROLL EFFECT -->
+<script>
+window.addEventListener("scroll", function(){
+  let nav = document.querySelector("nav");
+  if(window.scrollY > 50){
+    nav.style.background = "rgba(0,0,0,0.85)";
+  } else {
+    nav.style.background = "rgba(0,0,0,0.45)";
+  }
+});
+</script>
+
+<!-- ===================== PART 4 END ===================== -->
+
+</body>
+</html>
